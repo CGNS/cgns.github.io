@@ -209,13 +209,13 @@ CPEX0045
   * - Scope
     - Polynomial Data and Curved Grid Elements
   * - Contacts
-    - `Koen Hillewaert <koen.hillewaert@cenaero.be>`_
+    - `Koen Hillewaert <koen.hillewaert@cenaero.be>`_, `Scot Breitenfeld <brtnfld@hdfgroup.org>`_
   * - Documentation
-    - :download:`CPEX0045_HighOrder_v3.pdf <../../proposed_extensions/CPEX0045_HighOrder_v3.pdf>`
+    - :download:`CPEX0045_HighOrder_v3.pdf <../../proposed_extensions/CPEX0045_HighOrder_v3.pdf>` (adopted Aug.04.26), :download:`CPEX0045_HighOrder_v4_draft.pdf <../../proposed_extensions/CPEX0045_HighOrder_v4_draft.pdf>` (v3 with the v4 amendment; draft open for review until final approval on Mar.09.27; comments on `#577 <https://github.com/CGNS/CGNS/issues/577>`_)
   * - Date First Posted
     - Mar.26.19
   * - Date of Last Revision
-    - Aug.04.26
+    - Dec.07.26
   * - SIDS Status
     - accepted; awaiting implementation
   * - Filemap Status

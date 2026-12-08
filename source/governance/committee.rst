@@ -359,14 +359,17 @@ Steering Committee.
 
 Representation
 ^^^^^^^^^^^^^^
-The CGNS Steering Committee will consist of representatives from designated
-institutions rather than individual members. Changes or additions to Steering
-Committee membership will be based on potential contributions to the standard. Membership in
-the Steering Committee will be limited to 30 institutions that
-actively participate in developing, maintaining, distributing, and using
+The CGNS Steering Committee will consist primarily of representatives from designated
+institutions, along with a limited number of qualified individual members (such as
+independent consultants or emeritus contributors) who are not affiliated with a
+currently represented institution. Changes or additions to Steering Committee
+membership will be based on active and potential contributions to the standard. Total
+membership in the Steering Committee will be limited to 30 members (institutions and
+individuals combined), including no more than five individual members, all of whom
+actively participate in developing, maintaining, distributing, using, or promoting
 the CGNS Standard. No more than five institutions,
 i.e., have the same parent organization, may be related. Changes to the Membership
-(including the limit on the number of institutions) will be determined
+(including the limits on the number of members) will be determined
 by consensus or, if required, a two-thirds majority of the existing
 membership.
 
@@ -530,7 +533,7 @@ The CGNS Steering Committee has had the following chairs:
 -  Sep 2019 - May 2025 : Scot Breitenfeld (HDF Group) and Koen Hillewaert (Cenaero).
 -  May 2025 - Present  : Scot Breitenfeld (HDF Group)
 
-The current members of the committee are:
+The current member institutions of the committee are:
 
 - ANSYS
 - BETA CAE Systems
